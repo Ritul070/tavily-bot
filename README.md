@@ -1,5 +1,7 @@
 # 🤖 AI Agent
 
+🔗 **Live Demo:** [https://master-bot.streamlit.app/]
+
 An intelligent AI Agent built with **Python**, **Streamlit**, and **Google Gemini** that can understand user requests, automatically choose the correct tool, execute it, and return a natural language response.
 
 The agent combines the reasoning capabilities of a Large Language Model with multiple Python tools, making it capable of handling different tasks through a single chat interface.
